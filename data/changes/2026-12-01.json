@@ -1,0 +1,34 @@
+{"date":"2026-12-01",
+"new":[
+{"id":299579,"type":"shortage","status":"active_confirmed","brand":"VAGIFEM 10","din":"02325462","strength":"10MCG","company":"NOVO NORDISK CANADA INC","tier3":false},
+{"id":299611,"type":"shortage","status":"active_confirmed","brand":"PMS-LORAZEPAM","din":"00728187","strength":"0.5MG","company":"PHARMASCIENCE INC","tier3":false},
+{"id":299571,"type":"shortage","status":"anticipated_shortage","brand":"QUINSAIR","din":"02442302","strength":"240MG","company":"CHIESI FARMACEUTICI S.P.A.","tier3":false},
+{"id":299576,"type":"shortage","status":"anticipated_shortage","brand":"OMNIPAQUE 240","din":"02172739","strength":"518MG","company":"GE HEALTHCARE CANADA INC","tier3":false},
+{"id":299598,"type":"shortage","status":"anticipated_shortage","brand":"INVEGA","din":"02300273","strength":"3MG","company":"JANSSEN INC","tier3":false},
+{"id":299614,"type":"shortage","status":"anticipated_shortage","brand":"DEXILANT","din":"02354950","strength":"30MG","company":"TAKEDA CANADA INC","tier3":false}
+],
+"updated":[
+{"id":285738,"type":"shortage","status":"active_confirmed","brand":"PRIORIX-TETRA","din":"02297884","strength":"25118.9CCID50\n1000CCID50\n1995.2623PFU\n1000CCID50","company":"GLAXOSMITHKLINE INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":287558,"type":"shortage","status":"active_confirmed","brand":"ZOLOFT","din":"01962817","strength":"50MG","company":"BGP PHARMA ULC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":289841,"type":"shortage","status":"active_confirmed","brand":"BUPIVACAINE HYDROCHLORIDE IN DEXTROSE INJECTION USP","din":"02536714","strength":"7.5MG","company":"FORMATIVE PHARMA INC.","tier3":true,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":292534,"type":"shortage","status":"active_confirmed","brand":"WEGOVY","din":"02528517","strength":"2MG","company":"NOVO NORDISK CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":297453,"type":"shortage","status":"active_confirmed","brand":"TWYNSTA","din":"02371049","strength":"80MG\n5MG","company":"BOEHRINGER INGELHEIM (CANADA) LTD LTEE","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":299286,"type":"shortage","status":"active_confirmed","brand":"MILEY 21","din":"02556553","strength":"0.03MG\n0.15MG","company":"AMBICARE PHARMACEUTICALS INC.","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":299289,"type":"shortage","status":"active_confirmed","brand":"MILEY 28","din":"02556561","strength":"0.15MG\n0.03MG","company":"AMBICARE PHARMACEUTICALS INC.","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":299444,"type":"shortage","status":"active_confirmed","brand":"PRALUENT","din":"02547732","strength":"300MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false,"changes":[{"field":"actualStart","from":null,"to":"2026-11-30"}]},
+{"id":299447,"type":"shortage","status":"active_confirmed","brand":"PRALUENT","din":"02453835","strength":"150MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false,"changes":[{"field":"actualStart","from":null,"to":"2026-11-30"}]},
+{"id":292509,"type":"shortage","status":"anticipated_shortage","brand":"INVEGA","din":"02300303","strength":"9MG","company":"JANSSEN INC","tier3":false,"changes":[{"field":"estEnd","from":"2027-11-01","to":"2027-10-18"},{"field":"anticipatedStart","from":"2027-01-04","to":"2026-12-20"}]},
+{"id":295430,"type":"shortage","status":"anticipated_shortage","brand":"ERELZI","din":"02462877","strength":"25MG","company":"SANDOZ CANADA INCORPORATED","tier3":true,"changes":[{"field":"status","from":"active_confirmed","to":"anticipated_shortage"},{"field":"anticipatedStart","from":"2026-11-23","to":"2026-12-04"}]},
+{"id":296997,"type":"shortage","status":"anticipated_shortage","brand":"INVEGA","din":"02300281","strength":"6MG","company":"JANSSEN INC","tier3":false,"changes":[{"field":"estEnd","from":"2027-11-01","to":"2027-09-20"},{"field":"anticipatedStart","from":"2027-07-25","to":"2027-07-12"}]},
+{"id":299298,"type":"shortage","status":"anticipated_shortage","brand":"OMNISCAN","din":"02172771","strength":"287MG","company":"GE HEALTHCARE CANADA INC","tier3":false,"changes":[{"field":"comments","from":"Production Delay","to":"Production Delay; alternative SKU size is available"}]},
+{"id":277216,"type":"discontinuance","status":"to_be_discontinued","brand":"BEZALIP SR","din":"02083523","strength":"400MG","company":"ALLERGAN INC","tier3":false,"changes":[{"field":"discDate","from":"2027-03-31","to":"2027-05-31"}]}
+],
+"statusChanged":[
+{"id":287226,"type":"shortage","status":"resolved","brand":"DEXTROSE INJECTION USP","din":"02468514","strength":"500MG","company":"PFIZER CANADA ULC","tier3":true,"from":"active_confirmed","to":"resolved"},
+{"id":287154,"type":"shortage","status":"resolved","brand":"SANDOZ MEMANTINE FCT","din":"02375532","strength":"10MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":289011,"type":"discontinuance","status":"discontinued","brand":"TEZSPIRE","din":"02529548","strength":"110MG","company":"ASTRAZENECA CANADA INC","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":277223,"type":"discontinuance","status":"discontinued","brand":"SORIATANE","din":"02070863","strength":"25MG","company":"ALLERGAN INC","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":277220,"type":"discontinuance","status":"discontinued","brand":"SORIATANE","din":"02070847","strength":"10MG","company":"ALLERGAN INC","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":299608,"type":"discontinuance","status":"discontinued","brand":"TEVA-ESOMEPRAZOLE","din":"02423863","strength":"40MG","company":"TEVA CANADA LIMITED","tier3":false,"from":null,"to":"discontinued"},
+{"id":299605,"type":"discontinuance","status":"discontinued","brand":"TEVA-ESOMEPRAZOLE","din":"02423855","strength":"20MG","company":"TEVA CANADA LIMITED","tier3":false,"from":null,"to":"discontinued"}
+]}
