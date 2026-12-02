@@ -1,0 +1,13 @@
+{"date":"2026-12-02",
+"new":[],
+"updated":[
+{"id":289841,"type":"shortage","status":"active_confirmed","brand":"BUPIVACAINE HYDROCHLORIDE IN DEXTROSE INJECTION USP","din":"02536714","strength":"7.5MG","company":"FORMATIVE PHARMA INC.","tier3":true,"changes":[{"field":"comments","from":"Product is currently on 100% allocation","to":"Tier 3 replacement product is available at CPDN and McKesson"}]},
+{"id":296153,"type":"shortage","status":"active_confirmed","brand":"MYLAN-ATOVAQUONE/PROGUANIL","din":"02402165","strength":"250MG\n100MG","company":"MYLAN PHARMACEUTICALS ULC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":298578,"type":"shortage","status":"active_confirmed","brand":"CANDESARTAN/HCTZ","din":"02536064","strength":"12.5MG\n32MG","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-04","to":"2026-12-11"}]},
+{"id":266487,"type":"shortage","status":"anticipated_shortage","brand":"ESCITALOPRAM","din":"02430126","strength":"20MG","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"anticipatedStart","from":"2026-12-04","to":"2026-12-18"}]},
+{"id":295193,"type":"shortage","status":"anticipated_shortage","brand":"CITALOPRAM","din":"02353660","strength":"20MG","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"anticipatedStart","from":"2026-12-04","to":"2026-12-18"}]}
+],
+"statusChanged":[
+{"id":295196,"type":"shortage","status":"resolved","brand":"DILTIAZEM CD","din":"02400456","strength":"240MG","company":"SANIS HEALTH INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":295199,"type":"shortage","status":"resolved","brand":"DUTASTERIDE","din":"02443058","strength":"0.5MG","company":"SANIS HEALTH INC","tier3":false,"from":"active_confirmed","to":"resolved"}
+]}
