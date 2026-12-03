@@ -1,13 +1,30 @@
 {"date":"2026-12-02",
-"new":[],
+"new":[
+{"id":299815,"type":"shortage","status":"active_confirmed","brand":"PREGABALIN","din":"02405555","strength":"75MG","company":"SANIS HEALTH INC","tier3":false},
+{"id":299825,"type":"shortage","status":"active_confirmed","brand":"PREVACID","din":"02165503","strength":"15MG","company":"TAKEDA PHARMACEUTICALS AMERICA INC","tier3":false},
+{"id":299840,"type":"shortage","status":"active_confirmed","brand":"ADVAIR 250 DISKUS","din":"02240836","strength":"50MCG\n250MCG","company":"GLAXOSMITHKLINE INC","tier3":false},
+{"id":299827,"type":"discontinuance","status":"to_be_discontinued","brand":"TEVA-LANSOPRAZOLE","din":"02280515","strength":"15MG","company":"TEVA CANADA LIMITED","tier3":false},
+{"id":299830,"type":"discontinuance","status":"to_be_discontinued","brand":"TEVA-LANSOPRAZOLE","din":"02280523","strength":"30MG","company":"TEVA CANADA LIMITED","tier3":false}
+],
 "updated":[
 {"id":289841,"type":"shortage","status":"active_confirmed","brand":"BUPIVACAINE HYDROCHLORIDE IN DEXTROSE INJECTION USP","din":"02536714","strength":"7.5MG","company":"FORMATIVE PHARMA INC.","tier3":true,"changes":[{"field":"comments","from":"Product is currently on 100% allocation","to":"Tier 3 replacement product is available at CPDN and McKesson"}]},
 {"id":296153,"type":"shortage","status":"active_confirmed","brand":"MYLAN-ATOVAQUONE/PROGUANIL","din":"02402165","strength":"250MG\n100MG","company":"MYLAN PHARMACEUTICALS ULC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
 {"id":298578,"type":"shortage","status":"active_confirmed","brand":"CANDESARTAN/HCTZ","din":"02536064","strength":"12.5MG\n32MG","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-04","to":"2026-12-11"}]},
 {"id":266487,"type":"shortage","status":"anticipated_shortage","brand":"ESCITALOPRAM","din":"02430126","strength":"20MG","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"anticipatedStart","from":"2026-12-04","to":"2026-12-18"}]},
-{"id":295193,"type":"shortage","status":"anticipated_shortage","brand":"CITALOPRAM","din":"02353660","strength":"20MG","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"anticipatedStart","from":"2026-12-04","to":"2026-12-18"}]}
+{"id":295193,"type":"shortage","status":"anticipated_shortage","brand":"CITALOPRAM","din":"02353660","strength":"20MG","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"anticipatedStart","from":"2026-12-04","to":"2026-12-18"}]},
+{"id":265976,"type":"shortage","status":"active_confirmed","brand":"VISUDYNE","din":"02242367","strength":"15MG","company":"CHEPLAPHARM ARZNEIMITTEL GMBH","tier3":true,"changes":[{"field":"estEnd","from":"2026-12-31","to":"2027-06-30"}]},
+{"id":285537,"type":"shortage","status":"active_confirmed","brand":"ARIDOL","din":"02489562","strength":"40MG\n10MG\n20MG\n5MG","company":"PHARMAXIS EUROPE LIMITED","tier3":false,"changes":[{"field":"strength","from":"40MG\r\n10MG\r\n20MG\r\n5MG","to":"40MG\n10MG\n20MG\n5MG"}]},
+{"id":285738,"type":"shortage","status":"active_confirmed","brand":"PRIORIX-TETRA","din":"02297884","strength":"25118.9CCID50\n1000CCID50\n1995.2623PFU\n1000CCID50","company":"GLAXOSMITHKLINE INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-15","to":"2026-12-11"},{"field":"actualStart","from":null,"to":"2026-12-01"}]},
+{"id":290636,"type":"shortage","status":"active_confirmed","brand":"MOXIFLOXACIN","din":"02529076","strength":"0.5%","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"estEnd","from":null,"to":"2027-02-12"}]},
+{"id":297927,"type":"shortage","status":"active_confirmed","brand":"COSOPT PRESERVATIVE-FREE","din":"02258692","strength":"5MG\n20MG","company":"ELVIUM LIFE SCIENCES","tier3":false,"changes":[{"field":"estEnd","from":"2026-11-30","to":"2026-12-04"}]},
+{"id":294905,"type":"shortage","status":"anticipated_shortage","brand":"GEMCITABINE INJECTION","din":"02402831","strength":"38MG","company":"PFIZER CANADA ULC","tier3":false,"changes":[{"field":"anticipatedStart","from":"2026-12-31","to":"2027-01-29"}]},
+{"id":294908,"type":"shortage","status":"anticipated_shortage","brand":"GEMCITABINE INJECTION","din":"02402831","strength":"38MG","company":"PFIZER CANADA ULC","tier3":false,"changes":[{"field":"status","from":"active_confirmed","to":"anticipated_shortage"},{"field":"anticipatedStart","from":"2026-11-27","to":"2026-12-20"}]},
+{"id":292383,"type":"discontinuance","status":"to_be_discontinued","brand":"IZBA","din":"02457997","strength":"0.003%","company":"NOVARTIS PHARMACEUTICALS CANADA INC","tier3":false,"changes":[{"field":"discDate","from":"2027-04-30","to":"2027-02-28"}]}
 ],
 "statusChanged":[
 {"id":295196,"type":"shortage","status":"resolved","brand":"DILTIAZEM CD","din":"02400456","strength":"240MG","company":"SANIS HEALTH INC","tier3":false,"from":"active_confirmed","to":"resolved"},
-{"id":295199,"type":"shortage","status":"resolved","brand":"DUTASTERIDE","din":"02443058","strength":"0.5MG","company":"SANIS HEALTH INC","tier3":false,"from":"active_confirmed","to":"resolved"}
+{"id":295199,"type":"shortage","status":"resolved","brand":"DUTASTERIDE","din":"02443058","strength":"0.5MG","company":"SANIS HEALTH INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":299579,"type":"shortage","status":"resolved","brand":"VAGIFEM 10","din":"02325462","strength":"10MCG","company":"NOVO NORDISK CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":299220,"type":"shortage","status":"resolved","brand":"TPN ELECTROLYTES","din":"00590215","strength":"25.4MG\n74.55MG\n16.05MG\n16.55MG\n121MG","company":"PFIZER CANADA ULC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":298593,"type":"shortage","status":"resolved","brand":"LOSARTAN","din":"02388871","strength":"50MG","company":"SANIS HEALTH INC","tier3":false,"from":"active_confirmed","to":"resolved"}
 ]}
