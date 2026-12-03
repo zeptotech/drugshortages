@@ -1,0 +1,23 @@
+{"date":"2026-12-03",
+"new":[
+{"id":299857,"type":"shortage","status":"active_confirmed","brand":"STRAMUCIN","din":"02483459","strength":"2%","company":"GLENMARK PHARMACEUTICALS CANADA INC.","tier3":false},
+{"id":299860,"type":"shortage","status":"active_confirmed","brand":"GLN-OLMESARTAN HCTZ","din":"02475707","strength":"20MG\n12.5MG","company":"GLENMARK PHARMACEUTICALS CANADA INC.","tier3":false},
+{"id":299848,"type":"discontinuance","status":"to_be_discontinued","brand":"ACULAR","din":"01968300","strength":"0.5%","company":"ABBVIE CORPORATION","tier3":false}
+],
+"updated":[
+{"id":297029,"type":"shortage","status":"active_confirmed","brand":"GLN-OLMESARTAN HCTZ","din":"02475707","strength":"20MG\n12.5MG","company":"GLENMARK PHARMACEUTICALS CANADA INC.","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-26","to":"2027-01-10"}]},
+{"id":297032,"type":"shortage","status":"active_confirmed","brand":"GLN-OLMESARTAN","din":"02469820","strength":"40MG","company":"GLENMARK PHARMACEUTICALS CANADA INC.","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-12","to":"2026-12-30"}]},
+{"id":299576,"type":"shortage","status":"active_confirmed","brand":"OMNIPAQUE 240","din":"02172739","strength":"518MG","company":"GE HEALTHCARE CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-03"}]},
+{"id":299614,"type":"shortage","status":"active_confirmed","brand":"DEXILANT","din":"02354950","strength":"30MG","company":"TAKEDA CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-03"}]},
+{"id":296219,"type":"shortage","status":"anticipated_shortage","brand":"TEMODAL","din":"02241095","strength":"100MG","company":"MERCK CANADA INC","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-15","to":"2026-12-16"}]},
+{"id":275220,"type":"discontinuance","status":"to_be_discontinued","brand":"EMEND","din":"02298791","strength":"80MG","company":"MERCK CANADA INC","tier3":true,"changes":[{"field":"actualDiscDate","from":null,"to":"2026-12-04"}]}
+],
+"statusChanged":[
+{"id":299304,"type":"shortage","status":"resolved","brand":"ZIAGEN","din":"02240358","strength":"20MG","company":"VIIV HEALTHCARE ULC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":299830,"type":"discontinuance","status":"discontinued","brand":"TEVA-LANSOPRAZOLE","din":"02280523","strength":"30MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":299827,"type":"discontinuance","status":"discontinued","brand":"TEVA-LANSOPRAZOLE","din":"02280515","strength":"15MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":299879,"type":"discontinuance","status":"discontinued","brand":"GLN-DAPAGLIFLOZIN","din":"02519860","strength":"10MG","company":"GLENMARK PHARMACEUTICALS CANADA INC.","tier3":false,"from":null,"to":"discontinued"},
+{"id":299874,"type":"discontinuance","status":"discontinued","brand":"GLN-TOPIRAMATE","din":"02287765","strength":"25MG","company":"GLENMARK PHARMACEUTICALS CANADA INC.","tier3":false,"from":null,"to":"discontinued"},
+{"id":299870,"type":"discontinuance","status":"discontinued","brand":"GLN-TOPIRAMATE","din":"02287773","strength":"100MG","company":"GLENMARK PHARMACEUTICALS CANADA INC.","tier3":false,"from":null,"to":"discontinued"},
+{"id":299867,"type":"discontinuance","status":"reversed","brand":"GLN-TOPIRAMATE","din":"02287765","strength":"25MG","company":"GLENMARK PHARMACEUTICALS CANADA INC.","tier3":false,"from":null,"to":"reversed"}
+]}
