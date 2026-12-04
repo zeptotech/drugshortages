@@ -1,0 +1,16 @@
+{"date":"2026-12-04",
+"new":[
+{"id":299895,"type":"shortage","status":"anticipated_shortage","brand":"HYOSCINE BUTYLBROMIDE INJECTION BP","din":"02508419","strength":"20MG","company":"OMEGA LABORATORIES LIMITED","tier3":false},
+{"id":299898,"type":"shortage","status":"anticipated_shortage","brand":"NEOSTIGMINE OMEGA","din":"02230592","strength":"1MG","company":"OMEGA LABORATORIES LIMITED","tier3":false},
+{"id":299903,"type":"shortage","status":"anticipated_shortage","brand":"YESAFILI","din":"02558238","strength":"2MG","company":"BIOCON BIOLOGICS CANADA INC","tier3":false}
+],
+"updated":[
+{"id":278479,"type":"shortage","status":"active_confirmed","brand":"DEXAMETHASONE-OMEGA","din":"02204266","strength":"4MG","company":"OMEGA LABORATORIES LIMITED","tier3":true,"changes":[{"field":"estEnd","from":"2026-12-31","to":"2027-01-31"}]},
+{"id":288791,"type":"shortage","status":"active_confirmed","brand":"BUPIVACAINE HYDROCHLORIDE IN DEXTROSE INJECTION USP","din":"02512424","strength":"7.5MG","company":"OMEGA LABORATORIES LIMITED","tier3":true,"changes":[{"field":"estEnd","from":"2027-03-31","to":"2027-04-30"}]},
+{"id":292048,"type":"shortage","status":"active_confirmed","brand":"DIPHENIST","din":"02219336","strength":"50MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-31","to":"2027-02-28"}]},
+{"id":297875,"type":"shortage","status":"active_confirmed","brand":"TWYNSTA","din":"02371057","strength":"80MG\n10MG","company":"BOEHRINGER INGELHEIM (CANADA) LTD LTEE","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-03"}]}
+],
+"statusChanged":[
+{"id":298996,"type":"shortage","status":"resolved","brand":"RUPALL","din":"02456478","strength":"1MG","company":"MEDEXUS PHARMACEUTICALS INC.","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":296216,"type":"shortage","status":"resolved","brand":"TEMODAL","din":"02312794","strength":"140MG","company":"MERCK CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"}
+]}
