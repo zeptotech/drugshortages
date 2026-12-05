@@ -1,0 +1,8 @@
+{"date":"2026-12-05",
+"new":[],
+"updated":[
+{"id":295742,"type":"shortage","status":"active_confirmed","brand":"NEURONTIN","din":"02084279","strength":"300MG","company":"BGP PHARMA ULC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]}
+],
+"statusChanged":[
+{"id":275220,"type":"discontinuance","status":"discontinued","brand":"EMEND","din":"02298791","strength":"80MG","company":"MERCK CANADA INC","tier3":true,"from":"to_be_discontinued","to":"discontinued"}
+]}
