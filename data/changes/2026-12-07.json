@@ -1,0 +1,41 @@
+{"date":"2026-12-07",
+"new":[
+{"id":300054,"type":"shortage","status":"active_confirmed","brand":"SANDOZ ALFACALCIDOL","din":"02533316","strength":"0.25MCG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":300057,"type":"shortage","status":"active_confirmed","brand":"SANDOZ BRIMONIDINE","din":"02305429","strength":"0.2%","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":300065,"type":"shortage","status":"active_confirmed","brand":"SANDOZ FENTANYL PATCH","din":"02327163","strength":"100MCG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":300068,"type":"shortage","status":"active_confirmed","brand":"SANDOZ LOSARTAN HCT","din":"02313375","strength":"12.5MG\n50MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":300071,"type":"shortage","status":"active_confirmed","brand":"MIDAZOLAM INJECTION","din":"02240285","strength":"1MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":300074,"type":"shortage","status":"active_confirmed","brand":"SANDOZ TOLTERODINE LA","din":"02413140","strength":"2MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":300079,"type":"shortage","status":"active_confirmed","brand":"SANDOZ TOLTERODINE LA","din":"02413159","strength":"4MG","company":"SANDOZ CANADA INCORPORATED","tier3":false}
+],
+"updated":[
+{"id":286592,"type":"shortage","status":"active_confirmed","brand":"COTAZYM ECS 20","din":"00821373","strength":"25000UNIT\r\n100000UNIT\r\n100000UNIT","company":"ORGANON CANADA INC.","tier3":true,"changes":[{"field":"tier3","from":false,"to":true}]},
+{"id":286595,"type":"shortage","status":"active_confirmed","brand":"COTAZYM ECS 8","din":"00502790","strength":"10800UNIT\r\n45000UNIT\r\n42000UNIT","company":"ORGANON CANADA INC.","tier3":true,"changes":[{"field":"tier3","from":false,"to":true}]},
+{"id":287221,"type":"shortage","status":"active_confirmed","brand":"UROMITEXAN","din":"02241411","strength":"100MG","company":"BAXTER CORPORATION","tier3":false,"changes":[{"field":"tier3","from":true,"to":false}]},
+{"id":294297,"type":"shortage","status":"active_confirmed","brand":"COTAZYM","din":"00263818","strength":"40000UNIT\r\n35000UNIT\r\n10000UNIT","company":"ORGANON CANADA INC.","tier3":true,"changes":[{"field":"tier3","from":false,"to":true}]},
+{"id":294506,"type":"shortage","status":"active_confirmed","brand":"TAMIFLU","din":"02381842","strength":"6MG","company":"HOFFMANN-LA ROCHE LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-01","to":"2026-12-10"}]},
+{"id":296208,"type":"shortage","status":"active_confirmed","brand":"MEDROL","din":"00030988","strength":"4MG","company":"PFIZER CANADA ULC","tier3":false,"changes":[{"field":"estEnd","from":"2026-11-30","to":"2026-12-10"}]},
+{"id":296219,"type":"shortage","status":"active_confirmed","brand":"TEMODAL","din":"02241095","strength":"100MG","company":"MERCK CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":297423,"type":"shortage","status":"active_confirmed","brand":"ESTRADOT 25","din":"02245676","strength":"25MCG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"actualStart","from":null,"to":"2026-12-07"},{"field":"reason","from":"Demand increase for the drug.","to":"Disruption of the manufacture of the drug."}]},
+{"id":297939,"type":"shortage","status":"active_confirmed","brand":"ESTRADOT 37.5","din":"02243999","strength":"37.5MCG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"actualStart","from":null,"to":"2026-12-07"},{"field":"reason","from":"Demand increase for the drug.","to":"Disruption of the manufacture of the drug."}]},
+{"id":297945,"type":"shortage","status":"active_confirmed","brand":"SANDOZ CANDESARTAN PLUS","din":"02420740","strength":"32MG\n25MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2027-01-22"}]},
+{"id":297948,"type":"shortage","status":"active_confirmed","brand":"SANDOZ METFORMIN FC","din":"02246820","strength":"500MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-04","to":"2026-12-18"}]},
+{"id":298614,"type":"shortage","status":"active_confirmed","brand":"SANDOZ CANDESARTAN","din":"02326957","strength":"4MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-11","to":"2026-12-18"}]},
+{"id":298957,"type":"shortage","status":"active_confirmed","brand":"SANDOZ PERINDOPRIL ERBUMINE","din":"02470233","strength":"4MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-11-30","to":"2026-12-11"}]},
+{"id":299162,"type":"shortage","status":"active_confirmed","brand":"DILANTIN","din":"00022780","strength":"100MG","company":"BGP PHARMA ULC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":299562,"type":"shortage","status":"active_confirmed","brand":"LOXAPAC IM","din":"02169991","strength":"50MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-04","to":"2027-01-29"}]},
+{"id":294911,"type":"shortage","status":"anticipated_shortage","brand":"IDARUBICIN","din":"02410028","strength":"1MG","company":"PFIZER CANADA ULC","tier3":true,"changes":[{"field":"tier3","from":false,"to":true}]},
+{"id":294914,"type":"shortage","status":"anticipated_shortage","brand":"IDARUBICIN","din":"02410028","strength":"1MG","company":"PFIZER CANADA ULC","tier3":true,"changes":[{"field":"tier3","from":false,"to":true}]},
+{"id":294917,"type":"shortage","status":"anticipated_shortage","brand":"IDARUBICIN","din":"02410028","strength":"1MG","company":"PFIZER CANADA ULC","tier3":true,"changes":[{"field":"tier3","from":false,"to":true}]},
+{"id":297301,"type":"shortage","status":"anticipated_shortage","brand":"VIOKACE","din":"02241933","strength":"112500UNIT\n20880UNIT\n113400UNIT","company":"NESTLE ENTERPRISES S.A.","tier3":true,"changes":[{"field":"tier3","from":false,"to":true}]},
+{"id":291118,"type":"discontinuance","status":"to_be_discontinued","brand":"PERJETA-HERCEPTIN","din":"02405024","strength":"440MG\n420MG","company":"HOFFMANN-LA ROCHE LIMITED","tier3":false,"changes":[{"field":"discDate","from":"2026-11-30","to":"2027-01-31"},{"field":"mitigation","from":null,"to":"Discontinuation date and remaining supply date has been shifted to the end of January 2027 due to inventory levels remaining on hand."},{"field":"strength","from":"440MG\r\n420MG","to":"440MG\n420MG"}]}
+],
+"statusChanged":[
+{"id":298963,"type":"shortage","status":"resolved","brand":"SANDOZ SOLIFENACIN","din":"02399040","strength":"10MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":297398,"type":"shortage","status":"resolved","brand":"SANDOZ PANTOPRAZOLE","din":"02301075","strength":"20MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":283236,"type":"shortage","status":"removed","brand":"APO-DAPAGLIFLOZIN-METFORMIN","din":"02536153","strength":"5MG\r\n850MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"removed"},
+{"id":294045,"type":"shortage","status":"removed","brand":"MYLAN-ALMOTRIPTAN","din":"02398443","strength":"12.5MG","company":"MYLAN PHARMACEUTICALS ULC","tier3":false,"from":"active_confirmed","to":"removed"},
+{"id":289026,"type":"shortage","status":"resolved","brand":"SANDOZ LEFLUNOMIDE","din":"02283964","strength":"10MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":286954,"type":"shortage","status":"resolved","brand":"UROMITEXAN","din":"02241411","strength":"100MG","company":"BAXTER CORPORATION","tier3":false,"from":null,"to":"resolved"},
+{"id":258393,"type":"discontinuance","status":"discontinued","brand":"MENACTRA","din":"02279924","strength":"4.0MCG\n4.0MCG\n4.0MCG\n4.0MCG","company":"SANOFI PASTEUR LIMITED","tier3":false,"from":"to_be_discontinued","to":"discontinued"}
+]}
