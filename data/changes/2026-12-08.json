@@ -10,7 +10,12 @@
 {"id":300170,"type":"shortage","status":"anticipated_shortage","brand":"MYLAN-INDAPAMIDE","din":"02153483","strength":"2.5MG","company":"MYLAN PHARMACEUTICALS ULC","tier3":false},
 {"id":300198,"type":"shortage","status":"active_confirmed","brand":"SANDOZ METFORMIN FC","din":"02246821","strength":"850MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
 {"id":300201,"type":"shortage","status":"active_confirmed","brand":"SANDOZ RABEPRAZOLE","din":"02314177","strength":"10MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
-{"id":300204,"type":"shortage","status":"active_confirmed","brand":"VITAMIN B12","din":"00521515","strength":"1000MCG","company":"SANDOZ CANADA INCORPORATED","tier3":false}
+{"id":300204,"type":"shortage","status":"active_confirmed","brand":"VITAMIN B12","din":"00521515","strength":"1000MCG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":300214,"type":"shortage","status":"active_confirmed","brand":"IRBESARTAN","din":"02372371","strength":"150MG","company":"SANIS HEALTH INC","tier3":false},
+{"id":300219,"type":"shortage","status":"active_confirmed","brand":"AVALIDE","din":"02241818","strength":"12.5MG\n150MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false},
+{"id":300233,"type":"shortage","status":"anticipated_shortage","brand":"BUSCOPAN","din":"00363839","strength":"20MG","company":"SANOFI CONSUMER HEALTH INC","tier3":false},
+{"id":300238,"type":"shortage","status":"anticipated_shortage","brand":"JANUMET XR","din":"02416786","strength":"50MG\n500MG","company":"MERCK CANADA INC","tier3":false},
+{"id":300265,"type":"discontinuance","status":"to_be_discontinued","brand":"POSANOL","din":"02432676","strength":"300MG","company":"MERCK CANADA INC","tier3":false}
 ],
 "updated":[
 {"id":275980,"type":"shortage","status":"active_confirmed","brand":"NEURONTIN","din":"02084287","strength":"400MG","company":"BGP PHARMA ULC","tier3":false,"changes":[{"field":"estEnd","from":"2027-02-02","to":"2027-02-09"}]},
@@ -43,7 +48,7 @@
 {"id":295430,"type":"shortage","status":"anticipated_shortage","brand":"ERELZI","din":"02462877","strength":"25MG","company":"SANDOZ CANADA INCORPORATED","tier3":true,"changes":[{"field":"status","from":"active_confirmed","to":"anticipated_shortage"},{"field":"anticipatedStart","from":"2026-12-04","to":"2026-12-14"}]},
 {"id":296219,"type":"shortage","status":"active_confirmed","brand":"TEMODAL","din":"02241095","strength":"100MG","company":"MERCK CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-08"}]},
 {"id":296934,"type":"shortage","status":"anticipated_shortage","brand":"CABAZITAXEL FOR INJECTION","din":"02553791","strength":"60MG","company":"FORMATIVE PHARMA INC.","tier3":false,"changes":[{"field":"comments","from":"Reason for anticipated shortage is Health Canada Supplement delay. Product is on 100% allocation at CPDN.","to":"Product is on 100% allocation at CPDN."}]},
-{"id":291655,"type":"discontinuance","status":"to_be_discontinued","brand":"CLOBEX SPRAY","din":"02299739","strength":"0.05%","company":"GALDERMA CANADA INC.","tier3":false,"changes":[{"field":"discDate","from":"2026-11-30","to":"2026-12-30"},{"field":"comments","from":"Medical Information (Canada) at 1-800-467-2081 or via email at medinfo.canada@galderma.com \r\nCustomer Service at 1-800-467-2081 or via email at customer.service@galderma.com","to":"Medical Information (Canada) at 1-800-467-2081 or via email at medinfo.canada@galderma.com \nCustomer Service at 1-800-467-2081 or via email at customer.service@galderma.com"}]},
+{"id":291655,"type":"discontinuance","status":"to_be_discontinued","brand":"CLOBEX SPRAY","din":"02299739","strength":"0.05%","company":"GALDERMA CANADA INC.","tier3":false,"changes":[{"field":"actualDiscDate","from":null,"to":"2026-12-30"}]},
 {"id":298617,"type":"shortage","status":"active_confirmed","brand":"SANDOZ ENTACAPONE","din":"02380005","strength":"200MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-07","to":"2026-12-11"}]},
 {"id":298907,"type":"shortage","status":"active_confirmed","brand":"DEXTROSE INJECTION","din":"02517132","strength":"50%","company":"OMEGA LABORATORIES LIMITED","tier3":true,"changes":[{"field":"tier3","from":false,"to":true}]}
 ],
@@ -55,5 +60,20 @@
 {"id":271122,"type":"shortage","status":"resolved","brand":"NRA-CITALOPRAM","din":"02477645","strength":"20MG","company":"NORA PHARMA INC","tier3":false,"from":"active_confirmed","to":"resolved"},
 {"id":297902,"type":"shortage","status":"resolved","brand":"LANCORA","din":"02459981","strength":"7.5MG","company":"SERVIER CANADA INC","tier3":false,"from":null,"to":"resolved"},
 {"id":6725,"type":"shortage","status":"resolved","brand":"MENACTRA","din":"02279924","strength":"4.0 μG\n4.0 μG\n4.0 μG\n4.0 μG","company":"SANOFI PASTEUR LIMITED","tier3":false,"from":null,"to":"resolved"},
-{"id":18757,"type":"shortage","status":"resolved","brand":"APO CHLORTHALIDONE TAB 100MG","din":"00360287","strength":"100MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"resolved"}
+{"id":18757,"type":"shortage","status":"resolved","brand":"APO CHLORTHALIDONE TAB 100MG","din":"00360287","strength":"100MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":297361,"type":"shortage","status":"resolved","brand":"AVALIDE","din":"02241818","strength":"12.5MG\n150MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":157692,"type":"shortage","status":"resolved","brand":"STATEX TABLET 25MG","din":"00594636","strength":"25MG","company":"PALADIN LABS INC.","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":2448,"type":"shortage","status":"resolved","brand":"MANDELAMINE","din":"00499013","strength":"500 mg","company":"ERFA CANADA 2012 INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":95259,"type":"shortage","status":"resolved","brand":"PODOFILM LIQ 250MG/ML","din":"00598208","strength":"250MG","company":"PALADIN LABS INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":14425,"type":"shortage","status":"resolved","brand":"DALACIN T 1%","din":"00582301","strength":"1%","company":"PFIZER CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":14419,"type":"shortage","status":"resolved","brand":"DALACIN T 1%","din":"00582301","strength":"1%","company":"PFIZER CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":19903,"type":"shortage","status":"resolved","brand":"AMINOPHYLLINE INJ 50MG/ML","din":"00582654","strength":"50MG","company":"OMEGA LABORATORIES LTD","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":2473,"type":"shortage","status":"resolved","brand":"AMSA PD INJ 50MG/ML","din":"00582212","strength":"50 mg","company":"ERFA CANADA 2012 INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":18916,"type":"shortage","status":"resolved","brand":"APO METHAZIDE 15","din":"00441708","strength":"15MG\n250MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":18936,"type":"shortage","status":"resolved","brand":"APO METHAZIDE 25","din":"00441716","strength":"25MG\n250MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":18942,"type":"shortage","status":"resolved","brand":"APO OXTRIPHYLLINE TAB 200MG","din":"00441732","strength":"200MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":18954,"type":"shortage","status":"resolved","brand":"APO OXTRIPHYLLINE TAB 300MG","din":"00511692","strength":"300MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":18957,"type":"shortage","status":"resolved","brand":"APO HALOPERIDOL LIQ 2MG/ML","din":"00587702","strength":"2MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":19578,"type":"shortage","status":"resolved","brand":"APO AMPI LIQ 125MG/5ML","din":"00603260","strength":"125MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":19582,"type":"shortage","status":"resolved","brand":"APO AMPI CAPSULES 250MG","din":"00603279","strength":"250MG","company":"APOTEX INC","tier3":false,"from":"active_confirmed","to":"resolved"}
 ]}
