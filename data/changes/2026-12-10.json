@@ -1,0 +1,20 @@
+{"date":"2026-12-10",
+"new":[
+{"id":300371,"type":"shortage","status":"active_confirmed","brand":"VIMPAT","din":"02357666","strength":"10MG","company":"UCB CANADA INC","tier3":false},
+{"id":300388,"type":"shortage","status":"active_confirmed","brand":"ELREXFIO","din":"02543559","strength":"44MG","company":"PFIZER CANADA ULC","tier3":false}
+],
+"updated":[
+{"id":271125,"type":"shortage","status":"active_confirmed","brand":"NRA-CITALOPRAM","din":"02477653","strength":"40MG","company":"NORA PHARMA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":278501,"type":"shortage","status":"active_confirmed","brand":"PAXIL TAB 20MG","din":"01940481","strength":"20MG","company":"GLAXOSMITHKLINE INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2027-01-15"}]},
+{"id":291127,"type":"shortage","status":"active_confirmed","brand":"DRAXIMAGE MDP","din":"02329409","strength":"10MG","company":"JUBILANT DRAXIMAGE INC. DBA JUBILANT RADIOPHARMA","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-31","to":"2027-03-31"}]},
+{"id":291132,"type":"shortage","status":"active_confirmed","brand":"DRAXIMAGE GLUCEPTATE","din":"02342006","strength":"25MG\n3MG","company":"JUBILANT DRAXIMAGE INC. DBA JUBILANT RADIOPHARMA","tier3":true,"changes":[{"field":"estEnd","from":"2026-11-30","to":"2027-04-30"},{"field":"strength","from":"25MG\r\n3MG","to":"25MG\n3MG"}]},
+{"id":291138,"type":"shortage","status":"active_confirmed","brand":"DRAXIMAGE MDP-25","din":"02329239","strength":"25MG","company":"JUBILANT DRAXIMAGE INC. DBA JUBILANT RADIOPHARMA","tier3":false,"changes":[{"field":"estEnd","from":"2027-02-15","to":"2027-04-30"}]},
+{"id":291141,"type":"shortage","status":"active_confirmed","brand":"DRAX EXAMETAZIME","din":"02495848","strength":"0.5MG","company":"JUBILANT DRAXIMAGE INC. DBA JUBILANT RADIOPHARMA","tier3":false,"changes":[{"field":"estEnd","from":"2026-11-30","to":"2027-04-30"}]},
+{"id":297298,"type":"shortage","status":"active_confirmed","brand":"ULTRATAG RBC","din":"02329336","strength":"20MCI","company":"CURIUM CANADA INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-16","to":"2027-01-16"},{"field":"comments","from":"Ultratag RBC inventory has been depleted. The next lot is expected to release by December 16.\nWe understand the inconvenience this may cause you and apologize for the disruption.","to":"Ultratag RBC inventory has been depleted. The next lot is expected to release by January 16.\nWe understand the inconvenience this may cause you and apologize for the disruption."}]},
+{"id":299301,"type":"shortage","status":"active_confirmed","brand":"FLOVENT HFA","din":"02244292","strength":"125MCG","company":"GLAXOSMITHKLINE INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-09","to":"2026-12-23"}]},
+{"id":299771,"type":"shortage","status":"active_confirmed","brand":"CHOLETEC","din":"02329263","strength":"45MG","company":"BRACCO IMAGING CANADA","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-09"}]}
+],
+"statusChanged":[
+{"id":285738,"type":"shortage","status":"resolved","brand":"PRIORIX-TETRA","din":"02297884","strength":"25118.9CCID50\n1000CCID50\n1995.2623PFU\n1000CCID50","company":"GLAXOSMITHKLINE INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":296938,"type":"shortage","status":"resolved","brand":"ZAROXOLYN","din":"00888400","strength":"2.5MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"}
+]}
