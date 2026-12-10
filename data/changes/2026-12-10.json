@@ -1,7 +1,9 @@
 {"date":"2026-12-10",
 "new":[
 {"id":300371,"type":"shortage","status":"active_confirmed","brand":"VIMPAT","din":"02357666","strength":"10MG","company":"UCB CANADA INC","tier3":false},
-{"id":300388,"type":"shortage","status":"active_confirmed","brand":"ELREXFIO","din":"02543559","strength":"44MG","company":"PFIZER CANADA ULC","tier3":false}
+{"id":300388,"type":"shortage","status":"active_confirmed","brand":"ELREXFIO","din":"02543559","strength":"44MG","company":"PFIZER CANADA ULC","tier3":false},
+{"id":300411,"type":"shortage","status":"active_confirmed","brand":"DEXMEDETOMIDINE HYDROCHLORIDE FOR INJECTION, USP","din":"02467976","strength":"100MCG","company":"JUNO PHARMA CANADA INC.","tier3":false},
+{"id":300420,"type":"shortage","status":"anticipated_shortage","brand":"GRANISETRON HYDROCHLORIDE INJECTION","din":"02322765","strength":"1MG","company":"OMEGA LABORATORIES LIMITED","tier3":false}
 ],
 "updated":[
 {"id":271125,"type":"shortage","status":"active_confirmed","brand":"NRA-CITALOPRAM","din":"02477653","strength":"40MG","company":"NORA PHARMA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
@@ -12,9 +14,23 @@
 {"id":291141,"type":"shortage","status":"active_confirmed","brand":"DRAX EXAMETAZIME","din":"02495848","strength":"0.5MG","company":"JUBILANT DRAXIMAGE INC. DBA JUBILANT RADIOPHARMA","tier3":false,"changes":[{"field":"estEnd","from":"2026-11-30","to":"2027-04-30"}]},
 {"id":297298,"type":"shortage","status":"active_confirmed","brand":"ULTRATAG RBC","din":"02329336","strength":"20MCI","company":"CURIUM CANADA INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-16","to":"2027-01-16"},{"field":"comments","from":"Ultratag RBC inventory has been depleted. The next lot is expected to release by December 16.\nWe understand the inconvenience this may cause you and apologize for the disruption.","to":"Ultratag RBC inventory has been depleted. The next lot is expected to release by January 16.\nWe understand the inconvenience this may cause you and apologize for the disruption."}]},
 {"id":299301,"type":"shortage","status":"active_confirmed","brand":"FLOVENT HFA","din":"02244292","strength":"125MCG","company":"GLAXOSMITHKLINE INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-09","to":"2026-12-23"}]},
-{"id":299771,"type":"shortage","status":"active_confirmed","brand":"CHOLETEC","din":"02329263","strength":"45MG","company":"BRACCO IMAGING CANADA","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-09"}]}
+{"id":299771,"type":"shortage","status":"active_confirmed","brand":"CHOLETEC","din":"02329263","strength":"45MG","company":"BRACCO IMAGING CANADA","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-09"}]},
+{"id":284619,"type":"shortage","status":"active_confirmed","brand":"SCOPOLAMINE HYDROBROMIDE INJECTION","din":"02242810","strength":"0.4MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-31","to":"2027-01-11"},{"field":"comments","from":"PRODUCT ON ALLOCATION","to":null}]},
+{"id":288796,"type":"shortage","status":"active_confirmed","brand":"FAMOTIDINE OMEGA  -(WITH PRESERVATIVE,BENZYL ALCOHOL)","din":"02247745","strength":"10MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-10","to":null}]},
+{"id":289713,"type":"shortage","status":"active_confirmed","brand":"POTASSIUM CHLORIDE FOR INJECTION CONCENTRATE","din":"02480034","strength":"200mEq","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"actualEnd","from":null,"to":"2026-12-11"}]},
+{"id":292976,"type":"shortage","status":"active_confirmed","brand":"NITROJECT","din":"00778869","strength":"50MG","company":"JUNO PHARMA CANADA INC.","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-31","to":"2027-01-15"}]},
+{"id":298161,"type":"shortage","status":"active_confirmed","brand":"GLYCOPYRROLATE INJECTION","din":"02382857","strength":"0.2MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-31","to":"2027-03-31"}]},
+{"id":299215,"type":"shortage","status":"active_confirmed","brand":"STERILE WATER FOR INJECTION USP","din":"00402257","strength":"100%","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-11","to":"2026-12-18"}]},
+{"id":299241,"type":"shortage","status":"active_confirmed","brand":"SUCCINYLCHOLINE CHLORIDE INJECTION USP","din":"02422336","strength":"20MG","company":"HIKMA CANADA LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2027-03-31","to":"2027-05-31"}]},
+{"id":299571,"type":"shortage","status":"active_confirmed","brand":"QUINSAIR","din":"02442302","strength":"240MG","company":"CHIESI FARMACEUTICI S.P.A.","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":"2026-12-14","to":"2026-12-10"}]},
+{"id":299857,"type":"shortage","status":"active_confirmed","brand":"STRAMUCIN","din":"02483459","strength":"2%","company":"GLENMARK PHARMACEUTICALS CANADA INC.","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-20","to":"2027-01-07"}]},
+{"id":299895,"type":"shortage","status":"active_confirmed","brand":"HYOSCINE BUTYLBROMIDE INJECTION BP","din":"02508419","strength":"20MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-10"}]},
+{"id":261179,"type":"discontinuance","status":"to_be_discontinued","brand":"MANNITOL INJECTION USP","din":"00038016","strength":"20%","company":"ICU MEDICAL CANADA INC","tier3":false,"changes":[{"field":"actualDiscDate","from":null,"to":"2026-12-10"},{"field":"mitigation","from":"Last lot expires 30-SEP-2026","to":"Last lot expired 30-SEP-2026"}]}
 ],
 "statusChanged":[
 {"id":285738,"type":"shortage","status":"resolved","brand":"PRIORIX-TETRA","din":"02297884","strength":"25118.9CCID50\n1000CCID50\n1995.2623PFU\n1000CCID50","company":"GLAXOSMITHKLINE INC","tier3":false,"from":"active_confirmed","to":"resolved"},
-{"id":296938,"type":"shortage","status":"resolved","brand":"ZAROXOLYN","din":"00888400","strength":"2.5MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"}
+{"id":296938,"type":"shortage","status":"resolved","brand":"ZAROXOLYN","din":"00888400","strength":"2.5MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":299439,"type":"shortage","status":"resolved","brand":"COVERSYL","din":"02246624","strength":"8MG","company":"SERVIER CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":255412,"type":"shortage","status":"resolved","brand":"MYLAN-FINGOLIMOD","din":"02469715","strength":"0.5MG","company":"MYLAN PHARMACEUTICALS ULC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":300443,"type":"discontinuance","status":"discontinued","brand":"MYLAN-FINGOLIMOD","din":"02469715","strength":"0.5MG","company":"MYLAN PHARMACEUTICALS ULC","tier3":false,"from":null,"to":"discontinued"}
 ]}
