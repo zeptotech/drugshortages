@@ -1,0 +1,13 @@
+{"date":"2026-12-11",
+"new":[
+{"id":300446,"type":"shortage","status":"active_confirmed","brand":"DIASTAT","din":"02519070","strength":"10MG","company":"BAUSCH HEALTH, CANADA INC.","tier3":false},
+{"id":300454,"type":"shortage","status":"active_confirmed","brand":"IMITREX","din":"02230418","strength":"5MG","company":"GLAXOSMITHKLINE INC","tier3":false}
+],
+"updated":[
+{"id":296487,"type":"shortage","status":"active_confirmed","brand":"CABAZITAXEL FOR INJECTION","din":"02553783","strength":"45MG","company":"FORMATIVE PHARMA INC.","tier3":false,"changes":[{"field":"comments","from":"Cabazitaxel for Injection 60mg/6mL remains available at CPDN under 100% allocation. Contact customer.service@formativepharma.com for allocation adjustments.","to":"Pending Supplement approval by Health Canada. Limited quantity of product is available on 50% allocation at CPDN in Ontario. Cabazitaxel for Injection 60mg/6mL remains available at all CPDN locations under 50% allocation."}]},
+{"id":296934,"type":"shortage","status":"active_confirmed","brand":"CABAZITAXEL FOR INJECTION","din":"02553791","strength":"60MG","company":"FORMATIVE PHARMA INC.","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"estEnd","from":null,"to":"2026-12-30"},{"field":"actualStart","from":null,"to":"2026-12-10"},{"field":"anticipatedStart","from":"2027-02-12","to":"2026-12-10"},{"field":"reason","from":"Other (Please describe in comments)","to":"Demand increase for the drug."},{"field":"comments","from":"Product is on 100% allocation at CPDN.","to":"Product is available on 50% allocation at CPDN."}]}
+],
+"statusChanged":[
+{"id":289713,"type":"shortage","status":"resolved","brand":"POTASSIUM CHLORIDE FOR INJECTION CONCENTRATE","din":"02480034","strength":"200mEq","company":"OMEGA LABORATORIES LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":261179,"type":"discontinuance","status":"discontinued","brand":"MANNITOL INJECTION USP","din":"00038016","strength":"20%","company":"ICU MEDICAL CANADA INC","tier3":false,"from":"to_be_discontinued","to":"discontinued"}
+]}
