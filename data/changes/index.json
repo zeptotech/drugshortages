@@ -1,4 +1,5 @@
 [
+{"date":"2026-12-12","new":0,"updated":25,"statusChanged":1},
 {"date":"2026-12-11","new":21,"updated":28,"statusChanged":9},
 {"date":"2026-12-10","new":4,"updated":20,"statusChanged":5},
 {"date":"2026-12-09","new":3,"updated":7,"statusChanged":33},
@@ -25,6 +26,5 @@
 {"date":"2026-11-15","new":0,"updated":2,"statusChanged":0},
 {"date":"2026-11-14","new":0,"updated":0,"statusChanged":1},
 {"date":"2026-11-13","new":6,"updated":13,"statusChanged":4},
-{"date":"2026-11-12","new":20,"updated":35,"statusChanged":18},
-{"date":"2026-11-11","new":11,"updated":17,"statusChanged":4}
+{"date":"2026-11-12","new":20,"updated":35,"statusChanged":18}
 ]
