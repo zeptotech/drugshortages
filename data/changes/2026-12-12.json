@@ -25,7 +25,8 @@
 {"id":299060,"type":"shortage","status":"active_confirmed","brand":"JAMP OXCARBAZEPINE","din":"02560593","strength":"150MG","company":"JAMP PHARMA CORPORATION","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-04","to":"2027-04-27"}]},
 {"id":299063,"type":"shortage","status":"active_confirmed","brand":"JAMP PANTOPRAZOLE SODIUM","din":"02392623","strength":"40MG","company":"JAMP PHARMA CORPORATION","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-11","to":"2026-12-18"}]},
 {"id":299066,"type":"shortage","status":"active_confirmed","brand":"JAMP RIVASTIGMINE CAPSULES","din":"02552280","strength":"6MG","company":"JAMP PHARMA CORPORATION","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-15","to":"2027-01-29"}]},
-{"id":299071,"type":"shortage","status":"active_confirmed","brand":"JAMP SOLIFENACIN SUCCINATE","din":"02428911","strength":"5MG","company":"JAMP PHARMA CORPORATION","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-28","to":"2027-01-08"}]}
+{"id":299071,"type":"shortage","status":"active_confirmed","brand":"JAMP SOLIFENACIN SUCCINATE","din":"02428911","strength":"5MG","company":"JAMP PHARMA CORPORATION","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-28","to":"2027-01-08"}]},
+{"id":282362,"type":"shortage","status":"active_confirmed","brand":"ERFA HYDROQUINONE","din":"02491702","strength":"4%","company":"SEARCHLIGHT PHARMA INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-10-15","to":"2026-12-28"}]}
 ],
 "statusChanged":[
 {"id":294008,"type":"shortage","status":"resolved","brand":"JAMP TELMISARTAN-HCT","din":"02389959","strength":"25MG\n80MG","company":"JAMP PHARMA CORPORATION","tier3":false,"from":"active_confirmed","to":"resolved"}
