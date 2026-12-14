@@ -1,0 +1,8 @@
+{"date":"2026-12-14",
+"new":[],
+"updated":[
+{"id":290934,"type":"shortage","status":"active_confirmed","brand":"DACARBAZINE FOR INJECTION BP","din":"02241445","strength":"600MG","company":"PFIZER CANADA ULC","tier3":true,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":295430,"type":"shortage","status":"active_confirmed","brand":"ERELZI","din":"02462877","strength":"25MG","company":"SANDOZ CANADA INCORPORATED","tier3":true,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":299309,"type":"shortage","status":"active_confirmed","brand":"SUTENT","din":"02280795","strength":"12.5MG","company":"PFIZER CANADA ULC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]}
+],
+"statusChanged":[]}
