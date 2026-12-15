@@ -1,0 +1,13 @@
+{"date":"2026-12-15",
+"new":[
+{"id":300795,"type":"shortage","status":"active_confirmed","brand":"DEXILANT","din":"02354969","strength":"60MG","company":"TAKEDA CANADA INC","tier3":false}
+],
+"updated":[
+{"id":300269,"type":"shortage","status":"active_confirmed","brand":"OCTASA","din":"02529610","strength":"1600MG","company":"TILLOTTS PHARMA AG","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":293341,"type":"discontinuance","status":"to_be_discontinued","brand":"RETIN-A","din":"00443816","strength":"0.025%","company":"BAUSCH HEALTH, CANADA INC.","tier3":false,"changes":[{"field":"status","from":"discontinued","to":"to_be_discontinued"},{"field":"actualDiscDate","from":"2026-12-08","to":"2026-12-15"}]}
+],
+"statusChanged":[
+{"id":295719,"type":"shortage","status":"resolved","brand":"TISSEEL","din":"02326132","strength":"3000KIU\r\n500UNIT\r\n125MG\r\n40MCMOL","company":"BAXTER CORPORATION","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":300717,"type":"discontinuance","status":"discontinued","brand":"GRANISETRON HYDROCHLORIDE INJECTION","din":"02322765","strength":"1MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":300712,"type":"discontinuance","status":"discontinued","brand":"DEXAMETHASONE-OMEGA","din":"02204266","strength":"4MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"from":"to_be_discontinued","to":"discontinued"}
+]}
