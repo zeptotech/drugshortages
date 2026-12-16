@@ -1,0 +1,11 @@
+{"date":"2026-12-16",
+"new":[],
+"updated":[
+{"id":299298,"type":"shortage","status":"active_confirmed","brand":"OMNISCAN","din":"02172771","strength":"287MG","company":"GE HEALTHCARE CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":300843,"type":"shortage","status":"active_confirmed","brand":"IMOVANE","din":"01926799","strength":"7.5MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]}
+],
+"statusChanged":[
+{"id":293341,"type":"discontinuance","status":"discontinued","brand":"RETIN-A","din":"00443816","strength":"0.025%","company":"BAUSCH HEALTH, CANADA INC.","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":289339,"type":"discontinuance","status":"discontinued","brand":"TARO-RISPERIDONE","din":"02328313","strength":"0.5MG","company":"SUN PHARMA CANADA INC","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":289336,"type":"discontinuance","status":"discontinued","brand":"TARO-RISPERIDONE","din":"02328321","strength":"1MG","company":"SUN PHARMA CANADA INC","tier3":false,"from":"to_be_discontinued","to":"discontinued"}
+]}
