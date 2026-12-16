@@ -1,13 +1,30 @@
 {"date":"2026-12-15",
 "new":[
-{"id":300795,"type":"shortage","status":"active_confirmed","brand":"DEXILANT","din":"02354969","strength":"60MG","company":"TAKEDA CANADA INC","tier3":false}
+{"id":300795,"type":"shortage","status":"active_confirmed","brand":"DEXILANT","din":"02354969","strength":"60MG","company":"TAKEDA CANADA INC","tier3":false},
+{"id":300810,"type":"shortage","status":"active_confirmed","brand":"PDP-ISONIAZID","din":"00577804","strength":"300MG","company":"PENDOPHARM DIVISION OF PHARMASCIENCE INC","tier3":false},
+{"id":300822,"type":"shortage","status":"active_confirmed","brand":"PROHANCE","din":"02229056","strength":"279.3MG","company":"BRACCO IMAGING CANADA","tier3":false},
+{"id":300835,"type":"shortage","status":"active_confirmed","brand":"MINT-INDOMETHACIN","din":"02461811","strength":"25MG","company":"MINT PHARMACEUTICALS INC","tier3":false},
+{"id":300840,"type":"shortage","status":"anticipated_shortage","brand":"PRIMAQUINE","din":"02017776","strength":"26.3MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false},
+{"id":300843,"type":"shortage","status":"anticipated_shortage","brand":"IMOVANE","din":"01926799","strength":"7.5MG","company":"SANOFI-AVENTIS CANADA INC","tier3":false},
+{"id":300846,"type":"shortage","status":"anticipated_shortage","brand":"LUPIN-LETERMOVIR","din":"02559331","strength":"480MG","company":"LUPIN PHARMA CANADA LIMITED","tier3":false},
+{"id":300849,"type":"shortage","status":"anticipated_shortage","brand":"NALCROM","din":"00500895","strength":"100MG","company":"LUPIN PHARMA CANADA LIMITED","tier3":false}
 ],
 "updated":[
 {"id":300269,"type":"shortage","status":"active_confirmed","brand":"OCTASA","din":"02529610","strength":"1600MG","company":"TILLOTTS PHARMA AG","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
-{"id":293341,"type":"discontinuance","status":"to_be_discontinued","brand":"RETIN-A","din":"00443816","strength":"0.025%","company":"BAUSCH HEALTH, CANADA INC.","tier3":false,"changes":[{"field":"status","from":"discontinued","to":"to_be_discontinued"},{"field":"actualDiscDate","from":"2026-12-08","to":"2026-12-15"}]}
+{"id":293341,"type":"discontinuance","status":"to_be_discontinued","brand":"RETIN-A","din":"00443816","strength":"0.025%","company":"BAUSCH HEALTH, CANADA INC.","tier3":false,"changes":[{"field":"status","from":"discontinued","to":"to_be_discontinued"},{"field":"actualDiscDate","from":"2026-12-08","to":"2026-12-15"}]},
+{"id":195153,"type":"shortage","status":"active_confirmed","brand":"TEVA-PROGESTERONE","din":"02439913","strength":"100MG","company":"TEVA CANADA LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2027-02-28","to":"2028-07-01"}]},
+{"id":195627,"type":"shortage","status":"active_confirmed","brand":"TEVA-PROGESTERONE","din":"02439913","strength":"100MG","company":"TEVA CANADA LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2027-02-28","to":"2028-07-01"}]},
+{"id":298104,"type":"shortage","status":"active_confirmed","brand":"ISOVUE 200 INJECTION","din":"02229013","strength":"41%","company":"BRACCO IMAGING CANADA","tier3":false,"changes":[{"field":"estEnd","from":"2027-03-31","to":"2027-03-10"}]},
+{"id":299100,"type":"shortage","status":"active_confirmed","brand":"PDP-PYRAZINAMIDE","din":"00618810","strength":"500MG","company":"PENDOPHARM DIVISION OF PHARMASCIENCE INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-02","to":"2026-12-24"}]},
+{"id":299403,"type":"shortage","status":"active_confirmed","brand":"PROHANCE","din":"02229056","strength":"279.3MG","company":"BRACCO IMAGING CANADA","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2026-12-21"}]},
+{"id":299408,"type":"shortage","status":"active_confirmed","brand":"PROHANCE","din":"02229056","strength":"279.3MG","company":"BRACCO IMAGING CANADA","tier3":false,"changes":[{"field":"estEnd","from":null,"to":"2027-01-04"}]},
+{"id":300771,"type":"shortage","status":"active_confirmed","brand":"PMS-PROGESTERONE","din":"02476576","strength":"100MG","company":"PHARMASCIENCE INC","tier3":false,"changes":[{"field":"estEnd","from":"2027-02-15","to":"2027-01-06"}]}
 ],
 "statusChanged":[
 {"id":295719,"type":"shortage","status":"resolved","brand":"TISSEEL","din":"02326132","strength":"3000KIU\r\n500UNIT\r\n125MG\r\n40MCMOL","company":"BAXTER CORPORATION","tier3":false,"from":"active_confirmed","to":"resolved"},
 {"id":300717,"type":"discontinuance","status":"discontinued","brand":"GRANISETRON HYDROCHLORIDE INJECTION","din":"02322765","strength":"1MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
-{"id":300712,"type":"discontinuance","status":"discontinued","brand":"DEXAMETHASONE-OMEGA","din":"02204266","strength":"4MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"from":"to_be_discontinued","to":"discontinued"}
+{"id":300712,"type":"discontinuance","status":"discontinued","brand":"DEXAMETHASONE-OMEGA","din":"02204266","strength":"4MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":299903,"type":"shortage","status":"resolved","brand":"YESAFILI","din":"02558238","strength":"2MG","company":"BIOCON BIOLOGICS CANADA INC","tier3":false,"from":"anticipated_shortage","to":"resolved"},
+{"id":299390,"type":"shortage","status":"resolved","brand":"ISOVUE 300 INJECTION","din":"02229021","strength":"61%","company":"BRACCO IMAGING CANADA","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":298385,"type":"shortage","status":"resolved","brand":"CLIMARA 75","din":"02247500","strength":"75MCG","company":"BAYER INC","tier3":false,"from":"active_confirmed","to":"resolved"}
 ]}
