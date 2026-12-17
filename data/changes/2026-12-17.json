@@ -1,0 +1,12 @@
+{"date":"2026-12-17",
+"new":[],
+"updated":[],
+"statusChanged":[
+{"id":299450,"type":"shortage","status":"resolved","brand":"KIRSTY","din":"02520974","strength":"100UNIT","company":"BIOCON BIOLOGICS CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":300931,"type":"discontinuance","status":"discontinued","brand":"TIMOLOL MALEATE-EX","din":"02242276","strength":"0.5%","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":300926,"type":"discontinuance","status":"discontinued","brand":"TIMOLOL MALEATE-EX","din":"02242275","strength":"0.25%","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":300899,"type":"discontinuance","status":"discontinued","brand":"SANDOZ TRANDOLAPRIL","din":"02325764","strength":"4MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":300888,"type":"discontinuance","status":"discontinued","brand":"SANDOZ TRANDOLAPRIL","din":"02325756","strength":"2MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":300880,"type":"discontinuance","status":"discontinued","brand":"SANDOZ TRANDOLAPRIL","din":"02325748","strength":"1MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":300875,"type":"discontinuance","status":"discontinued","brand":"SANDOZ TRANDOLAPRIL","din":"02325721","strength":"0.5MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"}
+]}
