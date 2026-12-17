@@ -1,6 +1,25 @@
 {"date":"2026-12-17",
-"new":[],
-"updated":[],
+"new":[
+{"id":301258,"type":"shortage","status":"active_confirmed","brand":"LOTEMAX OINTMENT","din":"02421941","strength":"0.5%","company":"BAUSCH & LOMB INC","tier3":false},
+{"id":301268,"type":"shortage","status":"active_confirmed","brand":"VITAMIN B1","din":"00816078","strength":"100MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":301238,"type":"shortage","status":"anticipated_shortage","brand":"POSANOL","din":"02432676","strength":"300MG","company":"MERCK CANADA INC","tier3":false},
+{"id":301255,"type":"shortage","status":"anticipated_shortage","brand":"MICAFUNGIN SODIUM FOR INJECTION","din":"02547228","strength":"50MG","company":"JUNO PHARMA CANADA INC.","tier3":false},
+{"id":301263,"type":"shortage","status":"anticipated_shortage","brand":"HALOPERIDOL INJECTION, USP","din":"02406411","strength":"5MG","company":"FRESENIUS KABI CANADA LTD","tier3":false},
+{"id":301266,"type":"shortage","status":"anticipated_shortage","brand":"MYCOPHENOLATE MOFETIL FOR INJECTION, USP","din":"02444836","strength":"500MG","company":"ACCORD HEALTHCARE INC","tier3":false},
+{"id":301274,"type":"shortage","status":"anticipated_shortage","brand":"MAGNESIUM-45 0.5-4.5","din":"02219301","strength":"20.5G","company":"VANTIVE ULC","tier3":false}
+],
+"updated":[
+{"id":279595,"type":"shortage","status":"active_confirmed","brand":"FAMOTIDINE OMEGA -(WITHOUT PRESERVATIVE)","din":"02247735","strength":"10MG","company":"OMEGA LABORATORIES LIMITED","tier3":true,"changes":[{"field":"estEnd","from":"2027-02-28","to":"2027-03-31"}]},
+{"id":288796,"type":"shortage","status":"active_confirmed","brand":"FAMOTIDINE OMEGA  -(WITH PRESERVATIVE,BENZYL ALCOHOL)","din":"02247745","strength":"10MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"estEnd","from":null,"to":"2027-03-20"}]},
+{"id":289708,"type":"shortage","status":"active_confirmed","brand":"POTASSIUM CHLORIDE FOR INJECTION CONCENTRATE","din":"00402206","strength":"20mEq","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"actualEnd","from":null,"to":"2027-12-17"}]},
+{"id":290736,"type":"shortage","status":"active_confirmed","brand":"PHENYLEPHRINE HYDROCHLORIDE INJECTION USP 1%","din":"02238400","strength":"10MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-15","to":null}]},
+{"id":292509,"type":"shortage","status":"active_confirmed","brand":"INVEGA","din":"02300303","strength":"9MG","company":"JANSSEN INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-17"}]},
+{"id":295193,"type":"shortage","status":"active_confirmed","brand":"CITALOPRAM","din":"02353660","strength":"20MG","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-16"}]},
+{"id":298907,"type":"shortage","status":"active_confirmed","brand":"DEXTROSE INJECTION","din":"02517132","strength":"50%","company":"OMEGA LABORATORIES LIMITED","tier3":true,"changes":[{"field":"estEnd","from":"2027-01-31","to":"2027-03-31"},{"field":"comments","from":"PRODUCT PLACED ON PREVENTIVE ALLOCATION DUE TO HIGH DEMAND","to":"The product will remain under preventive allocation until January 8, 2027, due to high demand. \nEffective January 11, 2027, the Tier 3 product will once again be available without any allocation restrictions."}]},
+{"id":299215,"type":"shortage","status":"active_confirmed","brand":"STERILE WATER FOR INJECTION USP","din":"00402257","strength":"100%","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2027-02-05"},{"field":"comments","from":null,"to":"A batch has been released, and all orders have been fulfilled. The next batch is expected to be released on February 5, 2027."}]},
+{"id":266487,"type":"shortage","status":"anticipated_shortage","brand":"ESCITALOPRAM","din":"02430126","strength":"20MG","company":"SANIS HEALTH INC","tier3":false,"changes":[{"field":"anticipatedStart","from":"2026-12-18","to":"2027-01-08"}]},
+{"id":300420,"type":"shortage","status":"anticipated_shortage","brand":"GRANISETRON HYDROCHLORIDE INJECTION","din":"02322765","strength":"1MG","company":"OMEGA LABORATORIES LIMITED","tier3":false,"changes":[{"field":"estEnd","from":"2027-02-08","to":"2027-01-31"},{"field":"actualStart","from":null,"to":"2026-12-18"}]}
+],
 "statusChanged":[
 {"id":299450,"type":"shortage","status":"resolved","brand":"KIRSTY","din":"02520974","strength":"100UNIT","company":"BIOCON BIOLOGICS CANADA INC","tier3":false,"from":"active_confirmed","to":"resolved"},
 {"id":300931,"type":"discontinuance","status":"discontinued","brand":"TIMOLOL MALEATE-EX","din":"02242276","strength":"0.5%","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
@@ -8,5 +27,8 @@
 {"id":300899,"type":"discontinuance","status":"discontinued","brand":"SANDOZ TRANDOLAPRIL","din":"02325764","strength":"4MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
 {"id":300888,"type":"discontinuance","status":"discontinued","brand":"SANDOZ TRANDOLAPRIL","din":"02325756","strength":"2MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
 {"id":300880,"type":"discontinuance","status":"discontinued","brand":"SANDOZ TRANDOLAPRIL","din":"02325748","strength":"1MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
-{"id":300875,"type":"discontinuance","status":"discontinued","brand":"SANDOZ TRANDOLAPRIL","din":"02325721","strength":"0.5MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"}
+{"id":300875,"type":"discontinuance","status":"discontinued","brand":"SANDOZ TRANDOLAPRIL","din":"02325721","strength":"0.5MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":297875,"type":"shortage","status":"resolved","brand":"TWYNSTA","din":"02371057","strength":"80MG\n10MG","company":"BOEHRINGER INGELHEIM (CANADA) LTD LTEE","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":297453,"type":"shortage","status":"resolved","brand":"TWYNSTA","din":"02371049","strength":"80MG\n5MG","company":"BOEHRINGER INGELHEIM (CANADA) LTD LTEE","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":271125,"type":"shortage","status":"resolved","brand":"NRA-CITALOPRAM","din":"02477653","strength":"40MG","company":"NORA PHARMA INC","tier3":false,"from":"active_confirmed","to":"resolved"}
 ]}
