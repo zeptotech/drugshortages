@@ -1,0 +1,7 @@
+{"date":"2026-12-19",
+"new":[],
+"updated":[
+{"id":298874,"type":"shortage","status":"active_confirmed","brand":"ICATIBANT INJECTION","din":"02547562","strength":"10MG","company":"JAMP PHARMA CORPORATION","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2027-01-22"},{"field":"comments","from":null,"to":"Under Allocation"}]},
+{"id":299063,"type":"shortage","status":"active_confirmed","brand":"JAMP PANTOPRAZOLE SODIUM","din":"02392623","strength":"40MG","company":"JAMP PHARMA CORPORATION","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2027-01-22"},{"field":"comments","from":"Formats 30 and 500 are available","to":"Under Allocation"}]}
+],
+"statusChanged":[]}
