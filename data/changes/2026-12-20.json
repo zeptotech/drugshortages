@@ -1,0 +1,6 @@
+{"date":"2026-12-20",
+"new":[],
+"updated":[
+{"id":294908,"type":"shortage","status":"active_confirmed","brand":"GEMCITABINE INJECTION","din":"02402831","strength":"38MG","company":"PFIZER CANADA ULC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]}
+],
+"statusChanged":[]}
