@@ -1,0 +1,6 @@
+{"date":"2026-12-21",
+"new":[],
+"updated":[
+{"id":295430,"type":"shortage","status":"active_confirmed","brand":"ERELZI","din":"02462877","strength":"25MG","company":"SANDOZ CANADA INCORPORATED","tier3":true,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]}
+],
+"statusChanged":[]}
