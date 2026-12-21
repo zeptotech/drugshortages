@@ -1,6 +1,44 @@
 {"date":"2026-12-21",
-"new":[],
-"updated":[
-{"id":295430,"type":"shortage","status":"active_confirmed","brand":"ERELZI","din":"02462877","strength":"25MG","company":"SANDOZ CANADA INCORPORATED","tier3":true,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]}
+"new":[
+{"id":300827,"type":"shortage","status":"active_confirmed","brand":"PROHANCE","din":"02229056","strength":"279.3MG","company":"BRACCO IMAGING CANADA","tier3":false},
+{"id":301410,"type":"shortage","status":"active_confirmed","brand":"SANDOZ AMLODIPINE","din":"02284391","strength":"10MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":301413,"type":"shortage","status":"active_confirmed","brand":"SANDOZ IRBESARTAN HCT","din":"02337428","strength":"12.5MG\n150MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":301418,"type":"shortage","status":"active_confirmed","brand":"PROCAINAMIDE HYDROCHLORIDE INJECTION USP","din":"02184486","strength":"100MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":301421,"type":"shortage","status":"active_confirmed","brand":"SANDOZ RISEDRONATE","din":"02327295","strength":"35MG","company":"SANDOZ CANADA INCORPORATED","tier3":false},
+{"id":301462,"type":"shortage","status":"active_confirmed","brand":"M-DILTIAZEM CD","din":"02546108","strength":"240MG","company":"MANTRA PHARMA INC","tier3":false},
+{"id":301465,"type":"shortage","status":"active_confirmed","brand":"MINIMS TETRACAINE HYDROCHLORIDE","din":"02148544","strength":"1%","company":"BAUSCH & LOMB INC","tier3":false},
+{"id":301470,"type":"shortage","status":"active_confirmed","brand":"DILTIAZEM T","din":"02516101","strength":"120MG","company":"SANIS HEALTH INC","tier3":false},
+{"id":301473,"type":"shortage","status":"active_confirmed","brand":"PREGABALIN","din":"02405598","strength":"300MG","company":"SANIS HEALTH INC","tier3":false},
+{"id":301478,"type":"shortage","status":"active_confirmed","brand":"RIZATRIPTAN ODT","din":"02442906","strength":"5MG","company":"SANIS HEALTH INC","tier3":false},
+{"id":301485,"type":"shortage","status":"active_confirmed","brand":"EMLA PATCH","din":"02057794","strength":"2.5%\n2.5%","company":"ASPEN PHARMACARE CANADA INC.","tier3":false}
 ],
-"statusChanged":[]}
+"updated":[
+{"id":295430,"type":"shortage","status":"active_confirmed","brand":"ERELZI","din":"02462877","strength":"25MG","company":"SANDOZ CANADA INCORPORATED","tier3":true,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":284625,"type":"shortage","status":"active_confirmed","brand":"PRO-DILTIAZEM CD","din":"02540924","strength":"120MG","company":"PRO DOC LIMITEE","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-15","to":"2027-05-01"}]},
+{"id":284628,"type":"shortage","status":"active_confirmed","brand":"PRO-DILTIAZEM CD","din":"02540932","strength":"180MG","company":"PRO DOC LIMITEE","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-15","to":"2027-05-01"}]},
+{"id":284634,"type":"shortage","status":"active_confirmed","brand":"PRO-DILTIAZEM CD","din":"02540940","strength":"240MG","company":"PRO DOC LIMITEE","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-15","to":"2027-05-01"}]},
+{"id":284637,"type":"shortage","status":"active_confirmed","brand":"PRO-DILTIAZEM CD","din":"02540959","strength":"300MG","company":"PRO DOC LIMITEE","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-15","to":"2027-05-01"}]},
+{"id":288427,"type":"shortage","status":"active_confirmed","brand":"TRANDOLAPRIL","din":"02488701","strength":"2MG","company":"PRO DOC LIMITEE","tier3":false,"changes":[{"field":"estEnd","from":"2027-01-15","to":null}]},
+{"id":296401,"type":"shortage","status":"active_confirmed","brand":"SANDOZ RABEPRAZOLE","din":"02314185","strength":"20MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2026-12-25"}]},
+{"id":296516,"type":"shortage","status":"active_confirmed","brand":"M-DILTIAZEM CD","din":"02546086","strength":"120MG","company":"MANTRA PHARMA INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-15","to":"2027-01-04"}]},
+{"id":297948,"type":"shortage","status":"active_confirmed","brand":"SANDOZ METFORMIN FC","din":"02246820","strength":"500MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2027-01-08"}]},
+{"id":298614,"type":"shortage","status":"active_confirmed","brand":"SANDOZ CANDESARTAN","din":"02326957","strength":"4MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2027-01-08"}]},
+{"id":298617,"type":"shortage","status":"active_confirmed","brand":"SANDOZ ENTACAPONE","din":"02380005","strength":"200MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-18","to":"2027-01-08"}]},
+{"id":299100,"type":"shortage","status":"active_confirmed","brand":"PDP-PYRAZINAMIDE","din":"00618810","strength":"500MG","company":"PENDOPHARM DIVISION OF PHARMASCIENCE INC","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-24","to":"2027-01-21"}]},
+{"id":299298,"type":"shortage","status":"active_confirmed","brand":"OMNISCAN","din":"02172771","strength":"287MG","company":"GE HEALTHCARE CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"},{"field":"actualStart","from":null,"to":"2026-12-21"},{"field":"comments","from":"Production Delay; alternative SKU size is available","to":"Production Delay; alternative SKU sizes are available"}]},
+{"id":299403,"type":"shortage","status":"active_confirmed","brand":"PROHANCE","din":"02229056","strength":"279.3MG","company":"BRACCO IMAGING CANADA","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-21","to":"2026-12-23"}]},
+{"id":300467,"type":"shortage","status":"active_confirmed","brand":"SINGULAIR","din":"02238217","strength":"10MG","company":"ORGANON CANADA INC.","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-23","to":"2027-01-08"}]},
+{"id":300666,"type":"shortage","status":"active_confirmed","brand":"VISTITAN","din":"02429063","strength":"0.03%","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-25","to":"2027-01-08"}]},
+{"id":300674,"type":"shortage","status":"active_confirmed","brand":"SANDOZ RISEDRONATE","din":"02327295","strength":"35MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"changes":[{"field":"estEnd","from":"2026-12-25","to":"2027-01-08"}]}
+],
+"statusChanged":[
+{"id":300681,"type":"shortage","status":"resolved","brand":"ROCURONIUM BROMIDE INJECTION","din":"02318415","strength":"10MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":300198,"type":"shortage","status":"resolved","brand":"SANDOZ METFORMIN FC","din":"02246821","strength":"850MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":297951,"type":"shortage","status":"resolved","brand":"SANDOZ RABEPRAZOLE","din":"02314185","strength":"20MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":300108,"type":"shortage","status":"resolved","brand":"PRAVASTATIN","din":"02356562","strength":"40MG","company":"SANIS HEALTH INC","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":300065,"type":"shortage","status":"resolved","brand":"SANDOZ FENTANYL PATCH","din":"02327163","strength":"100MCG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":295677,"type":"shortage","status":"resolved","brand":"ESTRADOT 75","din":"02244001","strength":"75MCG","company":"SANDOZ CANADA INCORPORATED","tier3":true,"from":"active_confirmed","to":"resolved"},
+{"id":298954,"type":"shortage","status":"resolved","brand":"FENTANYL CITRATE INJECTION SDZ","din":"02384124","strength":"50MCG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":298948,"type":"shortage","status":"resolved","brand":"SANDOZ ABIRATERONE","din":"02486393","strength":"250MG","company":"SANDOZ CANADA INCORPORATED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":295465,"type":"shortage","status":"resolved","brand":"M-LATANOPROST-TIMOLOL","din":"02514516","strength":"50MCG\n5MG","company":"MANTRA PHARMA INC","tier3":false,"from":"active_confirmed","to":"resolved"}
+]}
