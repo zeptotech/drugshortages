@@ -1,0 +1,7 @@
+{"date":"2026-12-24",
+"new":[],
+"updated":[
+{"id":298664,"type":"shortage","status":"active_confirmed","brand":"MYLAN-SUMATRIPTAN","din":"02268906","strength":"25MG","company":"MYLAN PHARMACEUTICALS ULC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":301255,"type":"shortage","status":"active_confirmed","brand":"MICAFUNGIN SODIUM FOR INJECTION","din":"02547228","strength":"50MG","company":"JUNO PHARMA CANADA INC.","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]}
+],
+"statusChanged":[]}
