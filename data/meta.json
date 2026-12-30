@@ -1,6 +1,6 @@
-{"lastChecked":"2026-12-29T17:33:42-05:00",
-"counts":{"resolved":220,"active_confirmed":1783,"anticipated_shortage":80,"removed":2,"discontinued":34,"to_be_discontinued":194,"reversed":1},
+{"lastChecked":"2026-12-30T07:24:45-05:00",
+"counts":{"resolved":231,"active_confirmed":1772,"anticipated_shortage":80,"removed":2,"discontinued":34,"to_be_discontinued":194,"reversed":1},
 "recentDays":{"shortage":30,"discontinuance":30},
 "source":"Health Product Shortages Canada (healthproductshortages.ca)",
 "seeded":"2026-10-18",
-"lastChanged":"2026-12-29"}
+"lastChanged":"2026-12-30"}

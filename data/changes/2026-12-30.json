@@ -1,0 +1,16 @@
+{"date":"2026-12-30",
+"new":[],
+"updated":[],
+"statusChanged":[
+{"id":298499,"type":"shortage","status":"resolved","brand":"TEVA-PREGABALIN","din":"02361248","strength":"300MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":206416,"type":"shortage","status":"resolved","brand":"TEVA-CLONIDINE","din":"02304163","strength":"0.025MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":301173,"type":"shortage","status":"resolved","brand":"TEVA-SOLIFENACIN","din":"02397900","strength":"5MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":301053,"type":"shortage","status":"resolved","brand":"TEVA-CEPHALEXIN","din":"00583421","strength":"500MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":297169,"type":"shortage","status":"resolved","brand":"ZADITEN","din":"00577308","strength":"1MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":299534,"type":"shortage","status":"resolved","brand":"TEVA-PREGABALIN","din":"02361183","strength":"75MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":301179,"type":"shortage","status":"resolved","brand":"TEVA-DILTIAZEM XC","din":"02429349","strength":"300MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":298466,"type":"shortage","status":"resolved","brand":"TEVA-FOSINOPRIL","din":"02247802","strength":"10MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":301176,"type":"shortage","status":"resolved","brand":"TEVA-RASAGILINE","din":"02418444","strength":"1MG","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":301086,"type":"shortage","status":"resolved","brand":"TEVA-CLOBETASOL","din":"01910280","strength":"0.05%","company":"TEVA CANADA LIMITED","tier3":false,"from":"active_confirmed","to":"resolved"},
+{"id":217366,"type":"shortage","status":"resolved","brand":"MINT-ALENDRONATE","din":"02394871","strength":"70.0MG","company":"MINT PHARMACEUTICALS INC","tier3":false,"from":"active_confirmed","to":"resolved"}
+]}
