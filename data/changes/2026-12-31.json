@@ -1,5 +1,10 @@
 {"date":"2026-12-31",
-"new":[],
+"new":[
+{"id":301935,"type":"shortage","status":"active_confirmed","brand":"ACH-ESCITALOPRAM","din":"02434652","strength":"10MG","company":"ACCORD HEALTHCARE INC","tier3":false},
+{"id":301938,"type":"shortage","status":"active_confirmed","brand":"ACH-APIXABAN","din":"02487721","strength":"5MG","company":"ACCORD HEALTHCARE INC","tier3":false},
+{"id":301941,"type":"shortage","status":"active_confirmed","brand":"E-Z SCRUB 747 4%","din":"01939947","strength":"4%","company":"BECTON DICKINSON","tier3":false},
+{"id":301944,"type":"shortage","status":"anticipated_shortage","brand":"VENOFER","din":"02243716","strength":"20MG","company":"AMERICAN REGENT, INC","tier3":false}
+],
 "updated":[
 {"id":291733,"type":"shortage","status":"active_confirmed","brand":"LORAZEPAM SUBLINGUAL","din":"02410761","strength":"2MG","company":"AA PHARMA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
 {"id":292392,"type":"shortage","status":"active_confirmed","brand":"AFINITOR","din":"02339501","strength":"5MG","company":"NOVARTIS PHARMACEUTICALS CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
@@ -9,5 +14,6 @@
 ],
 "statusChanged":[
 {"id":300265,"type":"discontinuance","status":"discontinued","brand":"POSANOL","din":"02432676","strength":"300MG","company":"MERCK CANADA INC","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
-{"id":291655,"type":"discontinuance","status":"discontinued","brand":"CLOBEX SPRAY","din":"02299739","strength":"0.05%","company":"GALDERMA CANADA INC.","tier3":false,"from":"to_be_discontinued","to":"discontinued"}
+{"id":291655,"type":"discontinuance","status":"discontinued","brand":"CLOBEX SPRAY","din":"02299739","strength":"0.05%","company":"GALDERMA CANADA INC.","tier3":false,"from":"to_be_discontinued","to":"discontinued"},
+{"id":299571,"type":"shortage","status":"resolved","brand":"QUINSAIR","din":"02442302","strength":"240MG","company":"CHIESI FARMACEUTICI S.P.A.","tier3":false,"from":"active_confirmed","to":"resolved"}
 ]}
