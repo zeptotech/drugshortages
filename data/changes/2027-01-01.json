@@ -1,0 +1,12 @@
+{"date":"2027-01-01",
+"new":[],
+"updated":[
+{"id":297349,"type":"shortage","status":"active_confirmed","brand":"ZEULIDE DEPOT","din":"02462699","strength":"22.5MG","company":"VERITY PHARMACEUTICALS INC.","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":298815,"type":"shortage","status":"active_confirmed","brand":"HEPARIN SODIUM INJECTION USP","din":"02382326","strength":"10000UNIT","company":"PFIZER CANADA ULC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":301687,"type":"shortage","status":"active_confirmed","brand":"TARO-CARBAMAZEPINE","din":"02367394","strength":"100MG","company":"TARO PHARMACEUTICALS INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":301795,"type":"shortage","status":"active_confirmed","brand":"SPC-ROPINIROLE","din":"02314061","strength":"2MG","company":"SUN PHARMA CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":301798,"type":"shortage","status":"active_confirmed","brand":"TARO-SIMVASTATIN","din":"02329131","strength":"5MG","company":"SUN PHARMA CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":301806,"type":"shortage","status":"active_confirmed","brand":"TARO-SIMVASTATIN","din":"02329182","strength":"80MG","company":"SUN PHARMA CANADA INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]},
+{"id":301815,"type":"shortage","status":"active_confirmed","brand":"TARO-TICAGRELOR","din":"02492571","strength":"60MG","company":"TARO PHARMACEUTICALS INC","tier3":false,"changes":[{"field":"status","from":"anticipated_shortage","to":"active_confirmed"}]}
+],
+"statusChanged":[]}
